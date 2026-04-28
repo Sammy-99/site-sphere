@@ -1,0 +1,29 @@
+Create a comprehensive construction management app that enables companies to monitor project progress, track team members’ daily tasks and hours worked, and record the usage of key materials such as cement, steel, diesel, concrete, and other on-site resources.
+
+The app should provide detailed reporting on project profitability and resource allocation, helping managers make informed decisions. It should also include features for safety compliance and inventory management, ensuring materials and processes meet required standards.
+
+In addition, the platform should support equipment maintenance scheduling and worker certification tracking, helping teams stay compliant and operational. It should offer robust budget management tools to monitor project costs and expenses, with automated alerts to flag potential overspending.
+
+The data must be populated as per the current active or selected project.
+just create the frontend part for now to show the demo.
+ focus on the user interface and experience, with a clear dashboard displaying key metrics.
+It should be responsive and accessible across various devices.
+ The backend can be developed later, focusing on the API integrations and database management.
+ Ensure the design aligns with modern UI/UX principles, making it intuitive and visually appealing.
+ The onboarding process should be simple and guided.
+ Consider implementing user authentication and authorization features for secure access.
+ Include features for user profile management and data visualization.
+ Ensure seamless integration with existing systems and APIs.
+ Also, consider offline functionality for accessibility.
+The theme should be light and airy, most importantly, user-friendly.
+Should be tabular data and include options for customization for tracking the cement, steel, sand, diesel etc resources data.
+Should be a functionality to export data in the sheet.
+
+Sidebar options: Dashboard, Projects, Expenses, Material, Equipment, Team Member
+Dashboard: There should be cards and chart and graphs.
+Projects: Projects list and crud operation on this page and one project will be active at a time.
+Expenses: Expenses list and crud operation to add expenses for site, team and others related expenses.
+Materials: There should be material list like: cement, sand, concrete, steel, iron rod, diesel etc. Need a crud operation on daily basis and see the analytics with filters. There should be a import sheet option to add data from excel sheet, sheet would be different for different material.
+Equipment: There should be equipments list and crud operations and there should be a section for the equipment maintenece detials like: which equipment out of order? what type of maintenence need? How many days the equiment take to fix? what will be the expense for the fixing? and some other relavent details.
+Team member: Team management, vendor management etc with role (crud operation) 
+
